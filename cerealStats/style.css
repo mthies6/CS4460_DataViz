@@ -1,0 +1,73 @@
+body {
+    font: 12px sans-serif;
+}
+
+#legend {
+    font: 12px sans-serif;
+}
+
+.tick>line {
+    fill: none;
+    stroke: black;
+}
+
+.tick>text {
+    fill: black;
+}
+
+path.domain {
+    fill: none;
+    stroke-width: 2px;
+    stroke: black;
+}
+
+#wrapper {
+    clear: both;
+}
+
+#chart1 {
+    float: left;
+}
+
+#chart2 {
+    float: left;
+}
+
+#chart3 {
+    float: left;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+#chart4 {
+    float: left;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+#chart5 {
+    float: left;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+.lowCal{
+    fill: rgb(255, 225, 0);
+}
+
+.medCal{
+    fill: orange;
+}
+
+.highCal{
+    fill: red;
+}
+
+.label{
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.non_brushed{
+    fill: gray;
+}

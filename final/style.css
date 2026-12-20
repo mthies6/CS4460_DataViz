@@ -1,0 +1,44 @@
+.Out_of_town{
+    fill:magenta
+}
+.Forgot{
+    fill:blue
+}
+.COVID_concerns{
+    fill:red
+}
+.Illness_disability{
+    fill:green
+}
+.Not_interested {
+    fill:purple
+}
+.Busy_conflict{
+    fill:rgb(173, 122, 26)
+}
+.Transportation_problems{
+    fill: pink;
+}
+.Not_like_candidates_or_campaign{
+    fill: black
+}
+.Registration_problems {
+    fill:cyan
+}
+.Bad_weather {
+    fill: gray
+}
+.Inconvenient_polling_place{
+    fill: orange
+}
+.Other{
+    fill: darkblue
+}
+.Dont_know_refused{
+    fill:coral
+}
+
+.label{
+    font-weight: bold;
+    font-size: 20px;
+}

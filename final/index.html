@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mackenzie Thies - Final Project</title>
+    <link href="style.css" type="text/css" rel="stylesheet" />
+    <script src="https://d3js.org/d3.v4.min.js"></script>
+    <script type="text/javascript" src="./chart.js"></script>
+</head>
+
+<body>
+    <h1>Why Eligible Voters Didn't Vote in 2020</h4>
+    <div id="main">
+        <div>
+            <label class= "label"for="category">View by: </label>
+            <select class="custom-select" id="category" onchange="onCategoryChange()">
+                <option selected value="Total">None</option>
+                <option value="Age">Age</option>
+                <option value="Sex">Sex</option>
+                <option value="Race">Race/Ethnicity</option>
+                <option value="Education">Education</option>
+                <option value="Residency">Residency (in years)</option>
+                <option value="Region">Region</option>
+            </select>
+        </div>
+        <svg width="1000" height="600">
+        </svg>
+    </div>
+
+</body>
+
+</html>
